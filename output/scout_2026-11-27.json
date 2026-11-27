@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-27",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "score": 10,
+      "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.34290",
+      "pdf": "https://arxiv.org/pdf/2611.34290",
+      "source": "HuggingFace Daily",
+      "published": "2026-11-27"
+    },
+    {
+      "rank": 2,
+      "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "score": 10,
+      "summary": "TL;DR: When a multimodal LLM agent calls a learned visuomotor policy (e.g., a VLA), the system often fails at the handoff : the agent invokes the policy from states where the policy is not reliable. We call the region where the policy is reliable its handoff boundary , and propose Boundary-Aware Policy Learning . It...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.32238",
+      "pdf": "https://arxiv.org/pdf/2611.32238",
+      "source": "HuggingFace Daily",
+      "published": "2026-11-27"
+    },
+    {
+      "rank": 3,
+      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "score": 9,
+      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning Traces (DART), a...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.34928v1",
+      "pdf": "https://arxiv.org/pdf/2611.34928v1",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "rank": 4,
+      "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
+      "score": 9,
+      "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.34818v1",
+      "pdf": "https://arxiv.org/pdf/2611.34818v1",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    },
+    {
+      "rank": 5,
+      "title": "$\u03bc$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "score": 8,
+      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $\u03bc$-Bench, a benchmark for joint task completion in closed-loop,...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.34920v1",
+      "pdf": "https://arxiv.org/pdf/2611.34920v1",
+      "source": "arXiv",
+      "published": "2026-11-25"
+    }
+  ]
+}
