@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-01",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "score": 10,
+      "summary": "Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist....",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.39847v1",
+      "pdf": "https://arxiv.org/pdf/2611.39847v1",
+      "source": "arXiv",
+      "published": "2026-11-29"
+    },
+    {
+      "rank": 2,
+      "title": "Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware",
+      "score": 10,
+      "summary": "Agentic robots can improve their control programs and manipulation skills through experience, yet the hardware through which they act and sense typically remains fixed. We introduce HardwareRSI, to our knowledge the first framework for recursive self-improvement (RSI) of robot hardware in which a closed-loop...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.39816v1",
+      "pdf": "https://arxiv.org/pdf/2611.39816v1",
+      "source": "arXiv",
+      "published": "2026-11-29"
+    },
+    {
+      "rank": 3,
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "score": 10,
+      "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.39809v1",
+      "pdf": "https://arxiv.org/pdf/2611.39809v1",
+      "source": "arXiv",
+      "published": "2026-11-29"
+    },
+    {
+      "rank": 4,
+      "title": "How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models for Stateful Search",
+      "score": 10,
+      "summary": "Agentic search requires reasoning over evidence accumulated across interactions, yet the underlying language model is stateless across invocations. Existing approaches typically bridge this gap by carrying interaction histories across turns and applying post-training techniques. However, growing contexts can obscure...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.39796v1",
+      "pdf": "https://arxiv.org/pdf/2611.39796v1",
+      "source": "arXiv",
+      "published": "2026-11-29"
+    },
+    {
+      "rank": 5,
+      "title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
+      "score": 10,
+      "summary": "Large language model (LLM)-guided program search learns mainly which programs perform well. What it learns about why they perform well stays in text that no evaluation tests. When evaluations are expensive, these untested beliefs limit sample efficiency, because they decide which candidates are evaluated. We treat...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2611.39790v1",
+      "pdf": "https://arxiv.org/pdf/2611.39790v1",
+      "source": "arXiv",
+      "published": "2026-11-29"
+    }
+  ]
+}
