@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+      "score": 10,
+      "summary": "\ud83d\udd0e Skills are built for agents. We think skill search should be designed around what agents need as they work, and trained on what actually helps them make progress. \ud83e\udde0 That\u2019s the idea behind Skill-Venus, our open-source framework for agent-oriented skill search. We package search itself as a meta-skill, so an agent can...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.38132",
+      "pdf": "https://arxiv.org/pdf/2611.38132",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-01"
+    },
+    {
+      "rank": 2,
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "score": 10,
+      "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.36464",
+      "pdf": "https://arxiv.org/pdf/2611.36464",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-01"
+    },
+    {
+      "rank": 3,
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "score": 10,
+      "summary": "\ud83d\udd2d Visual agents are no longer fixed pipelines. They perceive, act, receive feedback, and increasingly improve from their own experience. But \"self-improving\" means very different things across papers, so we wrote a survey to sort it out. \ud83e\udde9 We view a visual agent as visual models (perception, planning, output) plus an...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.41879",
+      "pdf": "https://arxiv.org/pdf/2611.41879",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-01"
+    },
+    {
+      "rank": 4,
+      "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "score": 9,
+      "summary": "\ud83d\udc40 Can a general-purpose vision-language model watch a live video stream and know when to speak up, without any additional training? We built LiveCue to find out. Give it a request once, and it uses a frozen VLM to follow the stream, track what it has already reported, and decide when to wait or send an update. \ud83d\udcc8 With...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.40933",
+      "pdf": "https://arxiv.org/pdf/2611.40933",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-01"
+    },
+    {
+      "rank": 5,
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "score": 8,
+      "summary": "We're excited to release the technical report of ZETA (Zeroth Embodied Task Agent) , our real-time game agent! In frontier AAA games, the action space is much more complicated as in gatcha games. ZETA interacts with actual game environments at 5 Hz and has completed approximately 20 hours of main storyline gameplay in...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2611.36517",
+      "pdf": "https://arxiv.org/pdf/2611.36517",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-01"
+    }
+  ]
+}
