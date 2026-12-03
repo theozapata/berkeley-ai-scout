@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-03",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "score": 10,
+      "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a limited combination of surfaces. These studies generally bind each malicious...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.04309v1",
+      "pdf": "https://arxiv.org/pdf/2612.04309v1",
+      "source": "arXiv",
+      "published": "2026-12-02"
+    },
+    {
+      "rank": 2,
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "score": 8,
+      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.04357v1",
+      "pdf": "https://arxiv.org/pdf/2612.04357v1",
+      "source": "arXiv",
+      "published": "2026-12-02"
+    },
+    {
+      "rank": 3,
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "score": 8,
+      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.04353v1",
+      "pdf": "https://arxiv.org/pdf/2612.04353v1",
+      "source": "arXiv",
+      "published": "2026-12-02"
+    },
+    {
+      "rank": 4,
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "score": 8,
+      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.04338v1",
+      "pdf": "https://arxiv.org/pdf/2612.04338v1",
+      "source": "arXiv",
+      "published": "2026-12-02"
+    },
+    {
+      "rank": 5,
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "score": 8,
+      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.04327v1",
+      "pdf": "https://arxiv.org/pdf/2612.04327v1",
+      "source": "arXiv",
+      "published": "2026-12-02"
+    }
+  ]
+}
