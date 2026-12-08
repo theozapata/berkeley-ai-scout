@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "score": 10,
+      "summary": "NatureSwarm is a nature/bio inspired multiagent orchestration method that help scaling up thousands of LLM agents coordination",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.06455",
+      "pdf": "https://arxiv.org/pdf/2612.06455",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-07"
+    },
+    {
+      "rank": 2,
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "score": 9,
+      "summary": "Abstract Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.06392",
+      "pdf": "https://arxiv.org/pdf/2612.06392",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-07"
+    },
+    {
+      "rank": 3,
+      "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+      "score": 8,
+      "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.09235v1",
+      "pdf": "https://arxiv.org/pdf/2612.09235v1",
+      "source": "arXiv",
+      "published": "2026-12-05"
+    },
+    {
+      "rank": 4,
+      "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+      "score": 8,
+      "summary": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.09200v1",
+      "pdf": "https://arxiv.org/pdf/2612.09200v1",
+      "source": "arXiv",
+      "published": "2026-12-05"
+    },
+    {
+      "rank": 5,
+      "title": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+      "score": 8,
+      "summary": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are subdued: most hands...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.09196v1",
+      "pdf": "https://arxiv.org/pdf/2612.09196v1",
+      "source": "arXiv",
+      "published": "2026-12-05"
+    }
+  ]
+}
