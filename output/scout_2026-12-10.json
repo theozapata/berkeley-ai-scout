@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+      "score": 10,
+      "summary": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.15347v1",
+      "pdf": "https://arxiv.org/pdf/2612.15347v1",
+      "source": "arXiv",
+      "published": "2026-12-09"
+    },
+    {
+      "rank": 2,
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "score": 10,
+      "summary": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.15307v1",
+      "pdf": "https://arxiv.org/pdf/2612.15307v1",
+      "source": "arXiv",
+      "published": "2026-12-09"
+    },
+    {
+      "rank": 3,
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "score": 10,
+      "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.15274v1",
+      "pdf": "https://arxiv.org/pdf/2612.15274v1",
+      "source": "arXiv",
+      "published": "2026-12-09"
+    },
+    {
+      "rank": 4,
+      "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+      "score": 10,
+      "summary": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.15265v1",
+      "pdf": "https://arxiv.org/pdf/2612.15265v1",
+      "source": "arXiv",
+      "published": "2026-12-09"
+    },
+    {
+      "rank": 5,
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "score": 10,
+      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.15249v1",
+      "pdf": "https://arxiv.org/pdf/2612.15249v1",
+      "source": "arXiv",
+      "published": "2026-12-09"
+    }
+  ]
+}
