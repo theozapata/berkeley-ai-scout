@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "score": 10,
+      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.22959v1",
+      "pdf": "https://arxiv.org/pdf/2612.22959v1",
+      "source": "arXiv",
+      "published": "2026-12-14"
+    },
+    {
+      "rank": 2,
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "score": 10,
+      "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.22935v1",
+      "pdf": "https://arxiv.org/pdf/2612.22935v1",
+      "source": "arXiv",
+      "published": "2026-12-14"
+    },
+    {
+      "rank": 3,
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "score": 10,
+      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process....",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.22933v1",
+      "pdf": "https://arxiv.org/pdf/2612.22933v1",
+      "source": "arXiv",
+      "published": "2026-12-14"
+    },
+    {
+      "rank": 4,
+      "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+      "score": 10,
+      "summary": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.22794v1",
+      "pdf": "https://arxiv.org/pdf/2612.22794v1",
+      "source": "arXiv",
+      "published": "2026-12-14"
+    },
+    {
+      "rank": 5,
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "score": 9,
+      "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.22806v1",
+      "pdf": "https://arxiv.org/pdf/2612.22806v1",
+      "source": "arXiv",
+      "published": "2026-12-14"
+    }
+  ]
+}
