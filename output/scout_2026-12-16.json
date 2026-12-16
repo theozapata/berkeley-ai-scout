@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "score": 10,
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.25148v1",
+      "pdf": "https://arxiv.org/pdf/2612.25148v1",
+      "source": "arXiv",
+      "published": "2026-12-15"
+    },
+    {
+      "rank": 2,
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "score": 10,
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.25122v1",
+      "pdf": "https://arxiv.org/pdf/2612.25122v1",
+      "source": "arXiv",
+      "published": "2026-12-15"
+    },
+    {
+      "rank": 3,
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "score": 10,
+      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate,...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.25099v1",
+      "pdf": "https://arxiv.org/pdf/2612.25099v1",
+      "source": "arXiv",
+      "published": "2026-12-15"
+    },
+    {
+      "rank": 4,
+      "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+      "score": 10,
+      "summary": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.25039v1",
+      "pdf": "https://arxiv.org/pdf/2612.25039v1",
+      "source": "arXiv",
+      "published": "2026-12-15"
+    },
+    {
+      "rank": 5,
+      "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+      "score": 10,
+      "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber attacks such as device...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.25038v1",
+      "pdf": "https://arxiv.org/pdf/2612.25038v1",
+      "source": "arXiv",
+      "published": "2026-12-15"
+    }
+  ]
+}
