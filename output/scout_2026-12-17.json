@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-17",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "score": 10,
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "pdf": "https://arxiv.org/pdf/2612.27226v1",
+      "source": "arXiv",
+      "published": "2026-12-16"
+    },
+    {
+      "rank": 2,
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "score": 10,
+      "summary": "An agent can solve more tasks and still become less useful if it spends far more tokens or makes riskier tool calls. How can we improve one objective without losing ground on the others? We introduce NavRSI , a way to improve the code around an LLM agent while keeping its model weights fixed. At each round, NavRSI...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "pdf": "https://arxiv.org/pdf/2612.25663",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-17"
+    },
+    {
+      "rank": 3,
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "score": 9,
+      "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.27167v1",
+      "pdf": "https://arxiv.org/pdf/2612.27167v1",
+      "source": "arXiv",
+      "published": "2026-12-16"
+    },
+    {
+      "rank": 4,
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "score": 9,
+      "summary": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.27096v1",
+      "pdf": "https://arxiv.org/pdf/2612.27096v1",
+      "source": "arXiv",
+      "published": "2026-12-16"
+    },
+    {
+      "rank": 5,
+      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+      "score": 9,
+      "summary": "Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on the scale of organization we consider and on where we draw the boundary between agent...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.27078v1",
+      "pdf": "https://arxiv.org/pdf/2612.27078v1",
+      "source": "arXiv",
+      "published": "2026-12-16"
+    }
+  ]
+}
