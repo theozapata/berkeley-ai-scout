@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-18",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "score": 10,
+      "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another compaction that...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.29384v1",
+      "pdf": "https://arxiv.org/pdf/2612.29384v1",
+      "source": "arXiv",
+      "published": "2026-12-17"
+    },
+    {
+      "rank": 2,
+      "title": "Negotiation-Based Attacks on Language Model Agents",
+      "score": 10,
+      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it must decide during...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.29325v1",
+      "pdf": "https://arxiv.org/pdf/2612.29325v1",
+      "source": "arXiv",
+      "published": "2026-12-17"
+    },
+    {
+      "rank": 3,
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "score": 9,
+      "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.29398v1",
+      "pdf": "https://arxiv.org/pdf/2612.29398v1",
+      "source": "arXiv",
+      "published": "2026-12-17"
+    },
+    {
+      "rank": 4,
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "score": 8,
+      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.29415v1",
+      "pdf": "https://arxiv.org/pdf/2612.29415v1",
+      "source": "arXiv",
+      "published": "2026-12-17"
+    },
+    {
+      "rank": 5,
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "score": 8,
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.29393v1",
+      "pdf": "https://arxiv.org/pdf/2612.29393v1",
+      "source": "arXiv",
+      "published": "2026-12-17"
+    }
+  ]
+}
