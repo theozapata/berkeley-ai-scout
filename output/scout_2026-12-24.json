@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "score": 10,
+      "summary": "\ud83d\udc4b Hi everyone! We're the MemoraX AI team. \ud83e\udde0 What should an AI agent actually remember? Most long-term memory systems rely on general-purpose LLMs to write memories through prompting. We explore a different approach: training dedicated models to learn what to remember and how to organize it. We're excited to introduce...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "pdf": "https://arxiv.org/pdf/2612.37536",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 2,
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "score": 10,
+      "summary": "\ud83d\udee1\ufe0f Why Agent-Venus? Stronger agents aren\u2019t automatically safer, and safety alignment often comes with a \u201csafety tax\u201d of over-refusal and capability drops. We think compact agents should advance capability and intrinsic safety together\u2014completing long-horizon work reliably while respecting risk and authorization...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "pdf": "https://arxiv.org/pdf/2612.39625",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 3,
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "score": 8,
+      "summary": "For general-purpose robotic agents, perception should be an active process rather than a passive input. In this work, we investigate how MLLMs can actively acquire visual information during robotic manipulation. By leveraging 3D scene reconstruction from RGB-D observations, agents can obtain novel views on demand...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.20083",
+      "pdf": "https://arxiv.org/pdf/2612.20083",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 4,
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "score": 8,
+      "summary": "\ud83e\udd14 Deployed LLM agents collect a lot of trajectories. How can we turn them into a data flywheel that improves the model? Even better, can we do this without recreating the environment or relying on expensive RL? \ud83d\udca1 Introducing CDUP. We study context distillation (a.k.a. hint or privileged information distillation) in...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.38896",
+      "pdf": "https://arxiv.org/pdf/2612.38896",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 5,
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "score": 7,
+      "summary": "1/4\uff5cAnnouncement \ud83d\udcc4 The Confucius4-T3PO technical report is out! We have already open-sourced the model. Now see how we built it: a text-to-text LLM for simultaneous translation between Chinese and English, trained to advance the quality\u2013latency Pareto frontier in simultaneous translation....",
+      "takeaway": "Worth a quick look. Skim the abstract and PDF if the topic matches your current focus.",
+      "url": "https://arxiv.org/abs/2612.36232",
+      "pdf": "https://arxiv.org/pdf/2612.36232",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-24"
+    }
+  ]
+}
