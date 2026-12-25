@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "score": 10,
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.41450v1",
+      "pdf": "https://arxiv.org/pdf/2612.41450v1",
+      "source": "arXiv",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 2,
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "score": 10,
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.41435v1",
+      "pdf": "https://arxiv.org/pdf/2612.41435v1",
+      "source": "arXiv",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 3,
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "score": 10,
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.41397v1",
+      "pdf": "https://arxiv.org/pdf/2612.41397v1",
+      "source": "arXiv",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 4,
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "score": 10,
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.41368v1",
+      "pdf": "https://arxiv.org/pdf/2612.41368v1",
+      "source": "arXiv",
+      "published": "2026-12-24"
+    },
+    {
+      "rank": 5,
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "score": 10,
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.41344v1",
+      "pdf": "https://arxiv.org/pdf/2612.41344v1",
+      "source": "arXiv",
+      "published": "2026-12-24"
+    }
+  ]
+}
