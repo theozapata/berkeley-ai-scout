@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "score": 10,
+      "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.45354v1",
+      "pdf": "https://arxiv.org/pdf/2612.45354v1",
+      "source": "arXiv",
+      "published": "2026-12-28"
+    },
+    {
+      "rank": 2,
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "score": 10,
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.45343v1",
+      "pdf": "https://arxiv.org/pdf/2612.45343v1",
+      "source": "arXiv",
+      "published": "2026-12-28"
+    },
+    {
+      "rank": 3,
+      "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+      "score": 10,
+      "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.45300v1",
+      "pdf": "https://arxiv.org/pdf/2612.45300v1",
+      "source": "arXiv",
+      "published": "2026-12-28"
+    },
+    {
+      "rank": 4,
+      "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+      "score": 10,
+      "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilization, where the...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.45291v1",
+      "pdf": "https://arxiv.org/pdf/2612.45291v1",
+      "source": "arXiv",
+      "published": "2026-12-28"
+    },
+    {
+      "rank": 5,
+      "title": "OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents",
+      "score": 10,
+      "summary": "Multimodal foundation models still operate in a stop-and-wait, half-duplex cycle, staying blind and deaf between requests. Chaining separate speech, vision, and planning models fragments shared context and compounds noisy transcription errors, whereas running every layer on every frame is too slow and grows key-value...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.45239v1",
+      "pdf": "https://arxiv.org/pdf/2612.45239v1",
+      "source": "arXiv",
+      "published": "2026-12-28"
+    }
+  ]
+}
