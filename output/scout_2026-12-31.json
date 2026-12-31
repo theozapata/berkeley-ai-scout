@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "top_papers": [
+    {
+      "rank": 1,
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "score": 10,
+      "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.47118",
+      "pdf": "https://arxiv.org/pdf/2612.47118",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-31"
+    },
+    {
+      "rank": 2,
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "score": 9,
+      "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "https://arxiv.org/abs/2612.47551",
+      "pdf": "https://arxiv.org/pdf/2612.47551",
+      "source": "HuggingFace Daily",
+      "published": "2026-12-31"
+    },
+    {
+      "rank": 3,
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "score": 8,
+      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.49102v1",
+      "pdf": "https://arxiv.org/pdf/2612.49102v1",
+      "source": "arXiv",
+      "published": "2026-12-30"
+    },
+    {
+      "rank": 4,
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "score": 8,
+      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.49083v1",
+      "pdf": "https://arxiv.org/pdf/2612.49083v1",
+      "source": "arXiv",
+      "published": "2026-12-30"
+    },
+    {
+      "rank": 5,
+      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+      "score": 8,
+      "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while...",
+      "takeaway": "High priority \u2013 strongly related to agents / multi-agent systems. Read the abstract and decide if you want to deep-dive or save for a project idea.",
+      "url": "http://arxiv.org/abs/2612.49068v1",
+      "pdf": "https://arxiv.org/pdf/2612.49068v1",
+      "source": "arXiv",
+      "published": "2026-12-30"
+    }
+  ]
+}
